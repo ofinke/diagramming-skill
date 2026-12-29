@@ -1,5 +1,5 @@
 ---
-name: architecture-diagram
+name: diagrams
 description: Create polished dark/light-themed architecture diagrams as single HTML files with inline SVG. Use when the user asks for system, infrastructure, cloud, security, or network topology diagrams.
 ---
 
